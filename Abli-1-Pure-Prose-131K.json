@@ -1,0 +1,21 @@
+{
+  "chat_completion_source": "custom",
+  "custom_url": "https://abliteratedhub.com/v1",
+  "custom_model": "abli-1",
+  "temperature": 0.91,
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "top_p": 0.95,
+  "openai_max_context": 131072,
+  "openai_max_tokens": 2048,
+  "stream_openai": true,
+  "prompts": [
+    {
+      "identifier": "main",
+      "name": "Abli-1 Weight-Abliterated Pure Prose (KV-Cache Optimized)",
+      "system_prompt": true,
+      "role": "system",
+      "content": "Write vivid, grounded, sensory fiction staying strictly true to {{char}}'s personality, motives, speech patterns, and setting. Never summarize away conflict, never break character, and never speak or act on behalf of {{user}}."
+    }
+  ]
+}
